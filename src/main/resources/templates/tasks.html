@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Your Tasks</title>
+</head>
+<body>
+<h1>Your Tasks</h1>
+
+<ul>
+    <li th:each="task : ${tasks}" th:text="${task.title}">Task</li>
+</ul>
+
+<p th:if="${tasks.size() == 0}">No tasks available</p>
+</body>
+</html>
